@@ -41,5 +41,11 @@ def analyser(data):
     if (not isinstance(A,list) or len(A)!= n for any(not instance)) : 
         rasie ValueError("not dimension n x n")
 
+def verifier(data) : 
+    largeur, hauteur = data["largeur"], data["hauteur"]
+    if largeur != hauteur : 
+        raise ValueError("not dimension")
+
+
 
 def main():
